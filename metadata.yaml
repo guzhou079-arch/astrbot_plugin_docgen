@@ -1,0 +1,6 @@
+name: astrbot_plugin_docgen
+description: "文档工具箱 - 生成 Word/Excel/PPT，识别和分析 PDF/Excel/CSV/Word 文件"
+author: Guzhou
+version: "1.1.0"
+repo: ""
+star_cls_name: "DocGenPlugin"
